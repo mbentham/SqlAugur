@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-01
+
+### Security
+- Microsoft.Data.SqlClient 7.1.2 lifts the transitive System.Security.Cryptography.Pkcs from 9.0.18 to 9.0.21, clearing CVE-2026-84008 (high) and CVE-2026-70162 (moderate), both denial of service in CMS parsing.
+
+### Changed
+- Updated ModelContextProtocol 2.4.0, Microsoft.SqlServer.TransactSql.ScriptDom 180.154.0, Microsoft.Extensions.Hosting / System.Threading.RateLimiting 11.0.0 (major; the target framework stays net10.0).
+- Test projects: xunit.v3 4.0.3, Microsoft.NET.Test.Sdk 18.12.0, coverlet.collector 10.1.1, Testcontainers 4.17.0.
+
 ## [1.7.0] - 2026-10-13
 
 ### Added
